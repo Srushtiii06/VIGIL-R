@@ -1,0 +1,2 @@
+dataset,rows,features_raw,features_tree,features_dense,fraud,fraud_rate,time_span_days,review_interval,n_intervals
+PaySim,400000,10,11,10,206,0.000515,0.7083333333333334,step_hour,18

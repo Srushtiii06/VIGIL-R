@@ -1,0 +1,15 @@
+cohort,seed,signal,AUC_cohort_fraud_vs_same_segment_benign,AP_cohort_fraud_vs_all_test,cohort_fraud_test,same_segment_benign
+kmeans_cluster1,42,risk_p,,0.2434733228809981,12,0
+kmeans_cluster1,42,novelty_AE,,0.4444444444444444,12,0
+kmeans_cluster1,42,residual_AE,,0.3333333333333333,12,0
+kmeans_cluster1,42,novelty_SVDD,,0.3979454890460583,12,0
+kmeans_cluster1,42,residual_SVDD,,0.3799767191506866,12,0
+kmeans_cluster1,42,novelty_IF,,0.23832544512057696,12,0
+kmeans_cluster1,42,residual_IF,,0.11341627049901945,12,0
+kmeans_cluster1,43,risk_p,,0.375,12,0
+kmeans_cluster1,43,novelty_AE,,0.5170548362885824,12,0
+kmeans_cluster1,43,residual_AE,,0.3739303616183316,12,0
+kmeans_cluster1,43,novelty_SVDD,,0.25289984209339045,12,0
+kmeans_cluster1,43,residual_SVDD,,0.10361841745724305,12,0
+kmeans_cluster1,43,novelty_IF,,0.1081926461876957,12,0
+kmeans_cluster1,43,residual_IF,,0.023482739995442075,12,0

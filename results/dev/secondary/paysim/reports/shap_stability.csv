@@ -1,0 +1,4 @@
+pair,spearman_rank_corr,top15_jaccard
+slice1-slice2,1.0,1.0
+slice2-slice3,0.9714285714285715,1.0
+slice1-slice3,0.9714285714285715,1.0

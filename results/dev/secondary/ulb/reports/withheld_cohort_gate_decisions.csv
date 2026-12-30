@@ -1,0 +1,57 @@
+setting,seed,policy,budget,g,wn,wu,wd,val_mean_delta,val_pos_windows,val_prec_drop,audit_delta,audit_prec_drop,reason
+withheld:kmeans_cluster1,42,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,42,abl_no_gate,0.01,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,42,abl_no_gate,0.02,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,42,abl_no_gate,0.05,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,42,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,42,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,43,abl_no_gate,0.01,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,43,abl_no_gate,0.02,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,43,abl_no_gate,0.05,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster1,43,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster1,43,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met

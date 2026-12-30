@@ -1,0 +1,4 @@
+slice,n_fraud,mean_risk_drop_mask_top10,mean_risk_drop_mask_random10,sd_random10,share_random_draws_ge_top10,top3_features
+1,6,,,,,"type__ord, amount_log, nameDest_past_count"
+2,6,,,,,"type__ord, amount_log, nameDest_past_count"
+3,5,,,,,"type__ord, amount_log, nameDest_past_mean_amount"

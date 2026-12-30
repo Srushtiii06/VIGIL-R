@@ -1,0 +1,4 @@
+slice,n_fraud,mean_risk_drop_mask_top10,mean_risk_drop_mask_random10,sd_random10,share_random_draws_ge_top10,top3_features
+1,14,0.09797164052724838,0.04956490132608451,0.03998867506280653,0.0,"V14, V7, V9"
+2,3,,,,,"V14, V7, V9"
+3,29,0.09359946846961975,0.055006632775257455,0.029838147088842453,0.025,"V14, V7, V9"

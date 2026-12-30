@@ -1,0 +1,2 @@
+dataset,rows,features_raw,features_tree,features_dense,fraud,fraud_rate,time_span_days,review_interval,n_intervals
+IEEE-CIS,50000,456,487,456,1357,0.02714,12.765462962962962,day,13

@@ -1,0 +1,12 @@
+feature,mean_abs_shap_all_slices,mean_abs_shap_slice1,mean_abs_shap_slice2,mean_abs_shap_slice3
+type__ord,0.19945735,0.20801334,0.20411015,0.18624856
+amount_log,0.115345486,0.112002514,0.11562958,0.11840436
+nameDest_past_count,0.065216325,0.065565616,0.06926843,0.060814925
+nameDest_past_mean_amount,0.062526315,0.060835034,0.061172944,0.06557097
+nameDest_amount_ratio,0.059698556,0.059475202,0.058771983,0.060848486
+type__freq,0.052673716,0.055088587,0.052973527,0.04995904
+nameDest_time_since_previous,0.048388775,0.049906936,0.048538752,0.046720643
+nameOrig_past_mean_amount,0.0,0.0,0.0,0.0
+nameOrig_time_since_previous,0.0,0.0,0.0,0.0
+nameOrig_past_count,0.0,0.0,0.0,0.0
+nameOrig_amount_ratio,0.0,0.0,0.0,0.0

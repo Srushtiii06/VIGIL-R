@@ -1,0 +1,6 @@
+name,definition,train_support,train_share,val_fraud,test_fraud,eligible
+type=CASH_IN,type == CASH_IN,0,0.0,0,0,False
+type=CASH_OUT,type == CASH_OUT,80,0.5095541401273885,9,9,True
+type=DEBIT,type == DEBIT,0,0.0,0,0,False
+type=PAYMENT,type == PAYMENT,0,0.0,0,0,False
+type=TRANSFER,type == TRANSFER,77,0.49044585987261147,7,8,True

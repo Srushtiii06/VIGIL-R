@@ -1,0 +1,10 @@
+model,hp,V_es_PR_AUC,fit_s
+XGBoost,"{'depth': 7, 'colsample': 0.6, 'min_child': 3}",0.279856793253421,0.7165699999986828
+XGBoost,"{'depth': 9, 'colsample': 0.4, 'min_child': 5}",0.14246860471710338,0.40931429999909597
+LightGBM,"{'depth': 7, 'colsample': 0.6, 'min_child': 3}",0.12633142228626376,0.3316583999985596
+LightGBM,"{'depth': 9, 'colsample': 0.4, 'min_child': 5}",0.1267646096593465,0.29559060000065074
+CatBoost,"{'depth': 7, 'colsample': 0.6, 'min_child': 3}",0.1220871868834622,0.5149438000007649
+CatBoost,"{'depth': 9, 'colsample': 0.4, 'min_child': 5}",0.1220871868834622,0.5843573000001925
+LogisticRegression,{'C': 0.1},0.012002634565345357,0.10145060000104422
+LogisticRegression,{'C': 0.01},0.01152232427909542,0.08525530000042636
+MLP,"{'epochs': 5, 'lr': 0.001}",0.035088397696898505,8.89623340000071

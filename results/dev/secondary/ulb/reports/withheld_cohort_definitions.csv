@@ -1,0 +1,4 @@
+name,definition,train_support,train_share,val_fraud,test_fraud,eligible
+kmeans_cluster0,"nearest historical-fraud cluster 0 (k=3, PCA16)",30,0.14218009478672985,5,16,True
+kmeans_cluster1,"nearest historical-fraud cluster 1 (k=3, PCA16)",91,0.4312796208530806,0,12,True
+kmeans_cluster2,"nearest historical-fraud cluster 2 (k=3, PCA16)",90,0.4265402843601896,10,18,True

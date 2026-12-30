@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+data/raw/
+*.csv
+*.parquet
+
+# Model artifacts
+*.joblib
+*.pt
+*.pth
+*.pkl
+
+# Generated CatBoost files
+catboost_info/
+
+# Local database
+results/dev/vigil_investigations.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep evaluation reports
+!results/dev/reports/*.csv
+!results/dev/secondary/*/reports/*.csv

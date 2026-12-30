@@ -1,0 +1,517 @@
+{
+  "ieee": {
+    "project": "VIGIL-R",
+    "dataset": "IEEE-CIS",
+    "run_mode": "dev",
+    "use_gpu": false,
+    "elapsed_seconds": 71.76836739999999,
+    "config": {
+      "mode": "dev",
+      "datasets": [
+        "ieee",
+        "paysim",
+        "ulb"
+      ],
+      "ieee_rows": 50000,
+      "paysim_rows": 400000,
+      "ulb_rows": 150000,
+      "trees": 120,
+      "cat_iters": 120,
+      "es_rounds": 20,
+      "n_tune": 2,
+      "seeds": [
+        42,
+        43
+      ],
+      "n_ens": 2,
+      "cohort_n_ens": 2,
+      "mlp_epochs": 5,
+      "logreg_max_iter": 300,
+      "ae_epochs": 5,
+      "svdd_epochs": 5,
+      "ae_rows": 25000,
+      "if_rows": 25000,
+      "if_trees": 60,
+      "mc_passes": 8,
+      "review_budgets": [
+        0.005,
+        0.01,
+        0.02,
+        0.05
+      ],
+      "primary_budget": 0.01,
+      "n_boot": 200,
+      "run_cohorts": true,
+      "cohorts_per_def": 1,
+      "cohort_min_support": 30,
+      "cohort_min_test": 8,
+      "run_delay_experiment": true,
+      "label_delays": [
+        0,
+        1,
+        7,
+        14,
+        "mixed"
+      ],
+      "refit_days": 3,
+      "run_shap": true,
+      "shap_rows": 400,
+      "shap_random_draws": 40,
+      "drift_psi_threshold": 0.1,
+      "use_gpu": false,
+      "data_dir": "data/raw",
+      "output_dir": "results/dev",
+      "ieee_tx_path": null,
+      "ieee_id_path": null,
+      "paysim_path": null,
+      "ulb_path": null
+    },
+    "input_fingerprints": {
+      "train_transaction": {
+        "path": "C:\\Users\\Srushti's\\Srushti\\Vigil\\VIGIL-R\\data\\raw\\ieee\\train_transaction.csv",
+        "bytes": 683351067,
+        "sha256_head_tail": "7f320f2bf991792972af362ad8d847d12e4cf304ddc2db1345c9ede79574e4ea"
+      },
+      "train_identity": {
+        "path": "C:\\Users\\Srushti's\\Srushti\\Vigil\\VIGIL-R\\data\\raw\\ieee\\train_identity.csv",
+        "bytes": 26529680,
+        "sha256_head_tail": "3ffc91283031d5660ae15a341aa814961354124512619142ef6b5f619c4d1c15"
+      }
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "torch": "2.15.0",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    },
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "rows": {
+      "total": 50000,
+      "splits": {
+        "train": 30000,
+        "es": 2000,
+        "cal": 3000,
+        "gate": 3500,
+        "audit": 1500,
+        "test": 10000
+      }
+    },
+    "features_tree_count": 487,
+    "features_dense_count": 456,
+    "paysim_excluded_columns": [],
+    "methodology_checks": {
+      "chronological_order_verified": true,
+      "train_only_encoding_verified": true,
+      "cal_gate_audit_test_separated": true,
+      "closed_gate_fallback_verified": true,
+      "g4_delay_leakage_invariance": true,
+      "all_5_models_trained": [
+        "XGBoost",
+        "LightGBM",
+        "CatBoost",
+        "LogisticRegression",
+        "MLP"
+      ]
+    },
+    "saved_reports": [
+      "benchmarks.csv",
+      "benign_shift_stress_test.csv",
+      "calibration_comparison.csv",
+      "dataset_audit.csv",
+      "delayed_feedback_calibration.csv",
+      "drift_report.csv",
+      "feature_importance.csv",
+      "fold_indices.npz",
+      "gate_decisions.csv",
+      "gate_performance_ci.csv",
+      "model_comparison.csv",
+      "novelty_models_test.csv",
+      "reproducibility_manifest.json",
+      "review_budget_evaluation.csv",
+      "risk_coverage.csv",
+      "shap_faithfulness.csv",
+      "shap_stability.csv",
+      "split_summary.csv",
+      "tuning_log.csv",
+      "uncertainty_error_detection.csv",
+      "withheld_cohort_definitions.csv",
+      "withheld_cohort_deltas.csv",
+      "withheld_cohort_detection.csv",
+      "withheld_cohort_gate_decisions.csv",
+      "withheld_cohort_primary_endpoint.csv",
+      "withheld_cohort_results.csv"
+    ],
+    "saved_plots": [
+      "calibration_curves.png",
+      "delay_calibration.png",
+      "drift_psi.png",
+      "feature_importance.png",
+      "model_comparison.png",
+      "pr_curves.png",
+      "recall_at_k.png",
+      "risk_coverage.png",
+      "roc_curves.png"
+    ],
+    "saved_models": [
+      "CatBoost.joblib",
+      "LightGBM.joblib",
+      "LogisticRegression.joblib",
+      "MLP.pt",
+      "SignalBuilder.joblib",
+      "TabEncoder.joblib",
+      "XGBoost.joblib",
+      "novelty_AE.pt",
+      "novelty_IF.joblib",
+      "novelty_SVDD.pt"
+    ]
+  },
+  "paysim": {
+    "project": "VIGIL-R",
+    "dataset": "PaySim",
+    "run_mode": "dev",
+    "use_gpu": false,
+    "elapsed_seconds": 71.98884809999981,
+    "config": {
+      "mode": "dev",
+      "datasets": [
+        "ieee",
+        "paysim",
+        "ulb"
+      ],
+      "ieee_rows": 50000,
+      "paysim_rows": 400000,
+      "ulb_rows": 150000,
+      "trees": 120,
+      "cat_iters": 120,
+      "es_rounds": 20,
+      "n_tune": 2,
+      "seeds": [
+        42,
+        43
+      ],
+      "n_ens": 2,
+      "cohort_n_ens": 2,
+      "mlp_epochs": 5,
+      "logreg_max_iter": 300,
+      "ae_epochs": 5,
+      "svdd_epochs": 5,
+      "ae_rows": 25000,
+      "if_rows": 25000,
+      "if_trees": 60,
+      "mc_passes": 8,
+      "review_budgets": [
+        0.005,
+        0.01,
+        0.02,
+        0.05
+      ],
+      "primary_budget": 0.01,
+      "n_boot": 200,
+      "run_cohorts": true,
+      "cohorts_per_def": 1,
+      "cohort_min_support": 30,
+      "cohort_min_test": 8,
+      "run_delay_experiment": true,
+      "label_delays": [
+        0,
+        1,
+        7,
+        14,
+        "mixed"
+      ],
+      "refit_days": 3,
+      "run_shap": true,
+      "shap_rows": 400,
+      "shap_random_draws": 40,
+      "drift_psi_threshold": 0.1,
+      "use_gpu": false,
+      "data_dir": "data/raw",
+      "output_dir": "results/dev",
+      "ieee_tx_path": null,
+      "ieee_id_path": null,
+      "paysim_path": null,
+      "ulb_path": null
+    },
+    "input_fingerprints": {
+      "paysim": {
+        "path": "C:\\Users\\Srushti's\\Srushti\\Vigil\\VIGIL-R\\data\\raw\\paysim\\PS_20174392719_1491204439457_log.csv",
+        "bytes": 493534783,
+        "sha256_head_tail": "e1ce41537dfdc89cd11ff6ca0a71043b78b3924b302bf0fcebf38002153e1f01"
+      }
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "torch": "2.15.0",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    },
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "rows": {
+      "total": 400000,
+      "splits": {
+        "train": 240000,
+        "es": 16000,
+        "cal": 24000,
+        "gate": 28000,
+        "audit": 12000,
+        "test": 80000
+      }
+    },
+    "features_tree_count": 11,
+    "features_dense_count": 10,
+    "paysim_excluded_columns": [
+      "isFlaggedFraud",
+      "oldbalanceOrg",
+      "newbalanceOrig",
+      "oldbalanceDest",
+      "newbalanceDest",
+      "errorBalanceOrig",
+      "errorBalanceDest"
+    ],
+    "methodology_checks": {
+      "chronological_order_verified": true,
+      "train_only_encoding_verified": true,
+      "cal_gate_audit_test_separated": true,
+      "closed_gate_fallback_verified": true,
+      "g4_delay_leakage_invariance": true,
+      "all_5_models_trained": [
+        "XGBoost",
+        "LightGBM",
+        "CatBoost",
+        "LogisticRegression",
+        "MLP"
+      ]
+    },
+    "saved_reports": [
+      "benchmarks.csv",
+      "benign_shift_stress_test.csv",
+      "calibration_comparison.csv",
+      "dataset_audit.csv",
+      "delayed_feedback_calibration.csv",
+      "drift_report.csv",
+      "feature_importance.csv",
+      "fold_indices.npz",
+      "gate_decisions.csv",
+      "gate_performance_ci.csv",
+      "model_comparison.csv",
+      "novelty_models_test.csv",
+      "review_budget_evaluation.csv",
+      "risk_coverage.csv",
+      "shap_faithfulness.csv",
+      "shap_stability.csv",
+      "split_summary.csv",
+      "tuning_log.csv",
+      "uncertainty_error_detection.csv",
+      "withheld_cohort_definitions.csv",
+      "withheld_cohort_deltas.csv",
+      "withheld_cohort_detection.csv",
+      "withheld_cohort_gate_decisions.csv",
+      "withheld_cohort_primary_endpoint.csv",
+      "withheld_cohort_results.csv"
+    ],
+    "saved_plots": [
+      "calibration_curves.png",
+      "delay_calibration.png",
+      "drift_psi.png",
+      "feature_importance.png",
+      "model_comparison.png",
+      "pr_curves.png",
+      "recall_at_k.png",
+      "risk_coverage.png",
+      "roc_curves.png"
+    ],
+    "saved_models": [
+      "CatBoost.joblib",
+      "LightGBM.joblib",
+      "LogisticRegression.joblib",
+      "MLP.pt",
+      "SignalBuilder.joblib",
+      "TabEncoder.joblib",
+      "XGBoost.joblib",
+      "novelty_AE.pt",
+      "novelty_IF.joblib",
+      "novelty_SVDD.pt"
+    ]
+  },
+  "ulb": {
+    "project": "VIGIL-R",
+    "dataset": "ULB",
+    "run_mode": "dev",
+    "use_gpu": false,
+    "elapsed_seconds": 35.131770199999664,
+    "config": {
+      "mode": "dev",
+      "datasets": [
+        "ieee",
+        "paysim",
+        "ulb"
+      ],
+      "ieee_rows": 50000,
+      "paysim_rows": 400000,
+      "ulb_rows": 150000,
+      "trees": 120,
+      "cat_iters": 120,
+      "es_rounds": 20,
+      "n_tune": 2,
+      "seeds": [
+        42,
+        43
+      ],
+      "n_ens": 2,
+      "cohort_n_ens": 2,
+      "mlp_epochs": 5,
+      "logreg_max_iter": 300,
+      "ae_epochs": 5,
+      "svdd_epochs": 5,
+      "ae_rows": 25000,
+      "if_rows": 25000,
+      "if_trees": 60,
+      "mc_passes": 8,
+      "review_budgets": [
+        0.005,
+        0.01,
+        0.02,
+        0.05
+      ],
+      "primary_budget": 0.01,
+      "n_boot": 200,
+      "run_cohorts": true,
+      "cohorts_per_def": 1,
+      "cohort_min_support": 30,
+      "cohort_min_test": 8,
+      "run_delay_experiment": true,
+      "label_delays": [
+        0,
+        1,
+        7,
+        14,
+        "mixed"
+      ],
+      "refit_days": 3,
+      "run_shap": true,
+      "shap_rows": 400,
+      "shap_random_draws": 40,
+      "drift_psi_threshold": 0.1,
+      "use_gpu": false,
+      "data_dir": "data/raw",
+      "output_dir": "results/dev",
+      "ieee_tx_path": null,
+      "ieee_id_path": null,
+      "paysim_path": null,
+      "ulb_path": null
+    },
+    "input_fingerprints": {
+      "ulb": {
+        "path": "C:\\Users\\Srushti's\\Srushti\\Vigil\\VIGIL-R\\data\\raw\\ulb\\creditcard.csv",
+        "bytes": 150828752,
+        "sha256_head_tail": "eda25ced810f9e6541d457b23638e5fffd80859d395932d847c0e3a612de6f7b"
+      }
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1",
+      "xgboost": "3.4.1",
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "torch": "2.15.0",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    },
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "rows": {
+      "total": 150000,
+      "splits": {
+        "train": 90000,
+        "es": 6000,
+        "cal": 9000,
+        "gate": 10500,
+        "audit": 4500,
+        "test": 30000
+      }
+    },
+    "features_tree_count": 29,
+    "features_dense_count": 29,
+    "paysim_excluded_columns": [],
+    "methodology_checks": {
+      "chronological_order_verified": true,
+      "train_only_encoding_verified": true,
+      "cal_gate_audit_test_separated": true,
+      "closed_gate_fallback_verified": true,
+      "g4_delay_leakage_invariance": true,
+      "all_5_models_trained": [
+        "XGBoost",
+        "LightGBM",
+        "CatBoost",
+        "LogisticRegression",
+        "MLP"
+      ]
+    },
+    "saved_reports": [
+      "benchmarks.csv",
+      "benign_shift_stress_test.csv",
+      "calibration_comparison.csv",
+      "dataset_audit.csv",
+      "delayed_feedback_calibration.csv",
+      "drift_report.csv",
+      "feature_importance.csv",
+      "fold_indices.npz",
+      "gate_decisions.csv",
+      "gate_performance_ci.csv",
+      "model_comparison.csv",
+      "novelty_models_test.csv",
+      "review_budget_evaluation.csv",
+      "risk_coverage.csv",
+      "shap_faithfulness.csv",
+      "shap_stability.csv",
+      "split_summary.csv",
+      "tuning_log.csv",
+      "uncertainty_error_detection.csv",
+      "withheld_cohort_definitions.csv",
+      "withheld_cohort_deltas.csv",
+      "withheld_cohort_detection.csv",
+      "withheld_cohort_gate_decisions.csv",
+      "withheld_cohort_primary_endpoint.csv",
+      "withheld_cohort_results.csv"
+    ],
+    "saved_plots": [
+      "calibration_curves.png",
+      "delay_calibration.png",
+      "drift_psi.png",
+      "feature_importance.png",
+      "model_comparison.png",
+      "pr_curves.png",
+      "recall_at_k.png",
+      "risk_coverage.png",
+      "roc_curves.png"
+    ],
+    "saved_models": [
+      "CatBoost.joblib",
+      "LightGBM.joblib",
+      "LogisticRegression.joblib",
+      "MLP.pt",
+      "SignalBuilder.joblib",
+      "TabEncoder.joblib",
+      "XGBoost.joblib",
+      "novelty_AE.pt",
+      "novelty_IF.joblib",
+      "novelty_SVDD.pt"
+    ]
+  }
+}

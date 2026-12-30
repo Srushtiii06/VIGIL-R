@@ -1,0 +1,57 @@
+setting,seed,policy,budget,g,wn,wu,wd,val_mean_delta,val_pos_windows,val_prec_drop,audit_delta,audit_prec_drop,reason
+known_fraud,42,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,-4.0,0.12903225806451613,failed last pre-test audit
+known_fraud,42,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_gate,0.005,1,0.4,0.3,0.0,0.3333333333333333,1,-0.05555555555555556,0.0,0.0,open
+known_fraud,42,abl_no_gate,0.01,1,0.4,0.3,0.0,0.6666666666666666,1,-0.05128205128205129,-1.0,0.0625,open
+known_fraud,42,abl_no_gate,0.02,1,0.1,0.1,0.0,0.6666666666666666,1,-0.02777777777777779,-1.0,0.03225806451612903,open
+known_fraud,42,abl_no_gate,0.05,1,0.05,0.0,0.0,0.3333333333333333,1,-0.005649717514124297,1.0,-0.01315789473684209,open
+known_fraud,42,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,42,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+known_fraud,43,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+known_fraud,43,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,-1.0,0.03225806451612903,failed last pre-test audit
+known_fraud,43,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,-1.0,0.1111111111111111,open
+known_fraud,43,abl_no_gate,0.01,1,0.0,0.0,0.1,0.0,0,0.0,0.0,0.0,open
+known_fraud,43,abl_no_gate,0.02,1,0.01,0.0,0.0,1.0,2,-0.04111111111111113,0.0,0.0,open
+known_fraud,43,abl_no_gate,0.05,1,0.0,0.0,0.1,0.0,0,0.0,0.0,0.0,open
+known_fraud,43,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+known_fraud,43,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+known_fraud,43,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+known_fraud,43,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met

@@ -1,0 +1,5 @@
+setting,target,policy,budget,delta_cohort_fraud_mean_over_seeds,sd_over_seeds,seed0_CI95,seed0_p_boot,seeds_with_CI_above_0,n_seeds,slices_with_CI_above_0,delta_false_reviews,p_holm_over_family
+withheld:type=CASH_OUT,withheld cohort type=CASH_OUT,gated_AE,0.005,0.0,0.0,"[0.0, 0.0]",1.0,0,2,0,0.0,1.0
+withheld:type=CASH_OUT,withheld cohort type=CASH_OUT,gated_AE,0.01,0.0,0.0,"[0.0, 0.0]",1.0,0,2,0,0.0,1.0
+withheld:type=CASH_OUT,withheld cohort type=CASH_OUT,gated_AE,0.02,0.0,0.0,"[0.0, 0.0]",1.0,0,2,0,0.0,1.0
+withheld:type=CASH_OUT,withheld cohort type=CASH_OUT,gated_AE,0.05,0.0,0.0,"[0.0, 0.0]",1.0,0,2,0,0.0,1.0

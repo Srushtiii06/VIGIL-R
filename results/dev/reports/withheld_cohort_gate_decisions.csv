@@ -1,0 +1,113 @@
+setting,seed,policy,budget,g,wn,wu,wd,val_mean_delta,val_pos_windows,val_prec_drop,audit_delta,audit_prec_drop,reason
+withheld:ProductCD=W,42,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,42,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:ProductCD=W,42,abl_no_gate,0.01,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:ProductCD=W,42,abl_no_gate,0.02,1,0.05,0.1,0.0,1.6666666666666667,3,-0.06888888888888887,0.0,0.0,open
+withheld:ProductCD=W,42,abl_no_gate,0.05,1,0.0,0.1,0.0,0.3333333333333333,1,-0.005555555555555554,0.0,0.0,open
+withheld:ProductCD=W,42,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,42,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,42,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,42,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,-1.0,0.03225806451612903,failed last pre-test audit
+withheld:ProductCD=W,43,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_gate,0.005,1,0.0,0.3,0.0,1.0,3,-0.15873015873015875,0.0,0.0,open
+withheld:ProductCD=W,43,abl_no_gate,0.01,1,0.05,0.0,0.0,0.6666666666666666,1,-0.051282051282051266,0.0,0.0,open
+withheld:ProductCD=W,43,abl_no_gate,0.02,1,0.1,0.1,0.0,3.3333333333333335,2,-0.1361111111111111,0.0,0.0,open
+withheld:ProductCD=W,43,abl_no_gate,0.05,1,0.05,0.0,0.0,0.6666666666666666,1,-0.011299435028248586,1.0,-0.013157894736842105,open
+withheld:ProductCD=W,43,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:ProductCD=W,43,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,failed last pre-test audit
+withheld:ProductCD=W,43,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,42,abl_no_gate,0.01,1,0.0,0.3,0.0,0.3333333333333333,1,-0.025641025641025644,0.0,0.0,open
+withheld:kmeans_cluster2,42,abl_no_gate,0.02,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,42,abl_no_gate,0.05,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,42,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,42,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_AE,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_AE,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_AE,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_AE,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_SVDD,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_SVDD,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_SVDD,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_SVDD,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_IF,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_IF,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_IF,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,gated_IF,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_residual,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_residual,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_residual,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_residual,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_gate,0.005,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,43,abl_no_gate,0.01,1,0.05,0.0,0.0,0.3333333333333333,1,-0.025641025641025644,-1.0,0.0625,open
+withheld:kmeans_cluster2,43,abl_no_gate,0.02,1,0.0,0.0,0.1,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,43,abl_no_gate,0.05,1,0.005,0.0,0.0,0.0,0,0.0,0.0,0.0,open
+withheld:kmeans_cluster2,43,abl_no_uncertainty_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_uncertainty_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_uncertainty_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_uncertainty_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_drift_term,0.005,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_drift_term,0.01,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_drift_term,0.02,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
+withheld:kmeans_cluster2,43,abl_no_drift_term,0.05,0,0.0,0.0,0.0,0.0,0,0.0,,,validation criteria not met
