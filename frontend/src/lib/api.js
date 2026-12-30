@@ -1,4 +1,4 @@
-export const DEFAULT_API_BASE = "http://127.0.0.1:8000";
+export const DEFAULT_API_BASE = "https://vigil-r.onrender.com";
 
 export const DATASETS = [
   { key: "ieee", label: "IEEE-CIS", description: "Primary e-commerce card fraud dataset" },
